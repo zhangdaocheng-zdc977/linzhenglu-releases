@@ -1,8 +1,8 @@
 {
-  "version": "0.6.2.43",
-  "notes": "放宽更新下载超时适配国内网络",
+  "version": "0.6.2.44",
+  "notes": "新增备用镜像加速下载",
   "exe": "临证录.exe",
-  "sha256": "62599ee93bca91e3b4d909b1add9b37fa9370dddc36a5fc0c0d1b5cbb1c030ef",
+  "sha256": "081244c1c0e2edd34e47932fc1fa7cc7921516233e46d24b0a37a928c77401b5",
   "size": 4462292,
-  "publishedAt": "2026-12-08T03:48:33.154Z"
+  "publishedAt": "2026-12-08T05:49:30.021Z"
 }
