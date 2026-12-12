@@ -1,9 +1,9 @@
 {
-  "version": "0.6.2.96",
-  "notes": "体质报告改版+底色调淡",
+  "version": "0.6.2.97",
+  "notes": "检查更新加镜像兜底",
   "exe": "临证录.exe",
-  "mirror": "临证录-45ec7313.bin",
-  "sha256": "45ec73138f3c7f10a0162579e93a3acf3380a724d823769e04f17c20a787ffc9",
-  "size": 4486868,
-  "publishedAt": "2026-12-12T04:16:48.569Z"
+  "mirror": "临证录-e604c370.bin",
+  "sha256": "e604c370feb6f1a54687fa33d8b146510ac40b8d5d8421b7816da9bf40dc2b10",
+  "size": 4490964,
+  "publishedAt": "2026-12-12T08:35:24.489Z"
 }
