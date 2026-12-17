@@ -1,9 +1,9 @@
 {
-  "version": "0.6.2.97",
-  "notes": "检查更新加镜像兜底",
+  "version": "0.6.3.31",
+  "notes": "版本 0.6.3.31",
   "exe": "临证录.exe",
-  "mirror": "临证录-e604c370.bin",
-  "sha256": "e604c370feb6f1a54687fa33d8b146510ac40b8d5d8421b7816da9bf40dc2b10",
-  "size": 4490964,
-  "publishedAt": "2026-12-12T08:35:24.489Z"
+  "mirror": "临证录-9694ca32.bin",
+  "sha256": "9694ca32c1df997717b39bd798987bf1579c768edeaa736bcaf1442b15d436ce",
+  "size": 4675284,
+  "publishedAt": "2026-12-17T12:15:02.859Z"
 }
