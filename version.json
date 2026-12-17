@@ -1,9 +1,9 @@
 {
-  "version": "0.6.3.31",
-  "notes": "版本 0.6.3.31",
+  "version": "0.6.3.32",
+  "notes": "删除八纲页多余的返回患者概览按钮",
   "exe": "临证录.exe",
-  "mirror": "临证录-9694ca32.bin",
-  "sha256": "9694ca32c1df997717b39bd798987bf1579c768edeaa736bcaf1442b15d436ce",
+  "mirror": "临证录-53a558d9.bin",
+  "sha256": "53a558d91291ca99d615285bc3858c2cc50ac015a22cf6c9b091fdbdd480edb1",
   "size": 4675284,
-  "publishedAt": "2026-12-17T12:15:02.859Z"
+  "publishedAt": "2026-12-17T12:33:11.686Z"
 }
