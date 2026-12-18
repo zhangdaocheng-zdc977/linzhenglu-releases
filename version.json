@@ -1,9 +1,9 @@
 {
-  "version": "0.6.3.36",
-  "notes": "证型框预置典型证型库：全量下拉候选+常用快捷标签，医生可选可自行输入",
+  "version": "0.6.3.37",
+  "notes": "选择下载目录记住上次位置：对话框定位到已保存目录",
   "exe": "临证录.exe",
-  "mirror": "临证录-4f458e8e.bin",
-  "sha256": "4f458e8e9ac0949cbbd7f6c5b16d71e05aa55b1428c51d3da5f4c5a69a07cf1f",
+  "mirror": "临证录-77ed5c28.bin",
+  "sha256": "77ed5c286a512ad5bfbe2a701042a5e28e70ece5ccf00fc59ffaac99685ff993",
   "size": 4687572,
-  "publishedAt": "2026-12-18T13:51:17.283Z"
+  "publishedAt": "2026-12-18T14:26:02.873Z"
 }
