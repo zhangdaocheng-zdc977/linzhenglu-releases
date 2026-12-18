@@ -1,9 +1,9 @@
 {
-  "version": "0.6.3.32",
-  "notes": "删除八纲页多余的返回患者概览按钮",
+  "version": "0.6.3.36",
+  "notes": "证型框预置典型证型库：全量下拉候选+常用快捷标签，医生可选可自行输入",
   "exe": "临证录.exe",
-  "mirror": "临证录-53a558d9.bin",
-  "sha256": "53a558d91291ca99d615285bc3858c2cc50ac015a22cf6c9b091fdbdd480edb1",
-  "size": 4675284,
-  "publishedAt": "2026-12-17T12:33:11.686Z"
+  "mirror": "临证录-4f458e8e.bin",
+  "sha256": "4f458e8e9ac0949cbbd7f6c5b16d71e05aa55b1428c51d3da5f4c5a69a07cf1f",
+  "size": 4687572,
+  "publishedAt": "2026-12-18T13:51:17.283Z"
 }
