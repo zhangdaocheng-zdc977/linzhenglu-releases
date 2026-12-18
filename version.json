@@ -1,9 +1,9 @@
 {
-  "version": "0.6.3.41",
-  "notes": "检查更新界面精简：移除下载目录选择与过时提示；下载源加单源短超时，raw卡住快速切镜像",
+  "version": "0.6.3.43",
+  "notes": "设置页与语录页的返回按钮固定到右上角标题行，滚动时始终可见",
   "exe": "临证录.exe",
-  "mirror": "临证录-1e90d80b.bin",
-  "sha256": "1e90d80bf1efbfa86bb363bd8cfe3c2f13ab0854123e40dba1fe22575d7d7cab",
-  "size": 4687572,
-  "publishedAt": "2026-12-18T15:52:53.966Z"
+  "mirror": "临证录-17110e7d.bin",
+  "sha256": "17110e7d13de9058a9f928912bdf5ae53f8dccab50c341351f68e4968ada3f0d",
+  "size": 4691668,
+  "publishedAt": "2026-12-18T16:25:10.186Z"
 }
