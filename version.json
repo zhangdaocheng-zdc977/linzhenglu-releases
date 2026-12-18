@@ -1,9 +1,9 @@
 {
-  "version": "0.6.3.37",
-  "notes": "选择下载目录记住上次位置：对话框定位到已保存目录",
+  "version": "0.6.3.39",
+  "notes": "更新下载体验优化：下载完成立即安装（取消缓冲）、文件名一眼可认、提示文件路径、安装不删包",
   "exe": "临证录.exe",
-  "mirror": "临证录-77ed5c28.bin",
-  "sha256": "77ed5c286a512ad5bfbe2a701042a5e28e70ece5ccf00fc59ffaac99685ff993",
+  "mirror": "临证录-b5b3eab6.bin",
+  "sha256": "b5b3eab632fea70f0ebaf837625b21ad5ae72f8445f08442b8fb7bcf0068f0ae",
   "size": 4687572,
-  "publishedAt": "2026-12-18T14:26:02.873Z"
+  "publishedAt": "2026-12-18T14:58:41.374Z"
 }
