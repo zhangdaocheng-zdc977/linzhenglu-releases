@@ -1,0 +1,12 @@
+{
+  "version": "0.6.3.81",
+  "notes": "体质辨识兼夹体质按得分从高到低；患者综合报告八纲章节去掉辨证依据与规则提示；具体施治方案顺序改为针灸→中药→外治",
+  "installer": {
+    "file": "临证录-安装包-0.6.3.81.exe",
+    "mirror": "临证录-安装包-0.6.3.81-8aeefa14.bin",
+    "sha256": "8aeefa144a9769b30d9b81829df4bcdcd4f6474fa58336fbbb6ac9245fffdefd",
+    "size": 5112428
+  },
+  "publishedAt": "2026-12-20T15:46:13.365Z",
+  "manifest": "version-a438f5a6.json"
+}
