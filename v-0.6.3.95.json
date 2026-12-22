@@ -1,0 +1,12 @@
+{
+  "version": "0.6.3.95",
+  "notes": "修复内置演示患者（ID含下划线）点「添加舌照」无反应：宿主患者ID白名单放宽为允许下划线，与就诊ID一致",
+  "installer": {
+    "file": "临证录-安装包-0.6.3.95.exe",
+    "mirror": "临证录-安装包-0.6.3.95-63cea6fa.bin",
+    "sha256": "63cea6fa25f10fe8540cab9ab5293eec14c584a09726cea10f8bcae79be9c8ac",
+    "size": 5125297
+  },
+  "publishedAt": "2026-12-22T14:03:12.012Z",
+  "manifest": "version-9ff71fee.json"
+}
