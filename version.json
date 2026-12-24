@@ -1,12 +1,12 @@
 {
-  "version": "0.6.4.17",
-  "notes": "设置页「关于」与「检查更新」合并为同一面板",
+  "version": "0.6.4.18",
+  "notes": "修复更新下载长时间卡在下载中：缩短单源与总超时，下载中忽略迟到回包",
   "installer": {
-    "file": "临证录-安装包-0.6.4.17.exe",
-    "mirror": "临证录-安装包-0.6.4.17-0b28bfab.bin",
-    "sha256": "0b28bfab32e74f4f044ca8c300785ed3d6b055379b58aac5d1c318969f0be780",
-    "size": 5214880
+    "file": "临证录-安装包-0.6.4.18.exe",
+    "mirror": "临证录-安装包-0.6.4.18-dfc3308d.bin",
+    "sha256": "dfc3308d5ad7fdea9f2b530a7a4acb0aba149604cfda0787fea8777f318317ad",
+    "size": 5215100
   },
-  "publishedAt": "2026-12-24T14:01:03.162Z",
-  "manifest": "version-e7000f94.json"
+  "publishedAt": "2026-12-24T14:34:05.748Z",
+  "manifest": "version-ade485a9.json"
 }
