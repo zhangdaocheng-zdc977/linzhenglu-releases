@@ -1,12 +1,12 @@
 {
-  "version": "0.6.4.18",
-  "notes": "修复更新下载长时间卡在下载中：缩短单源与总超时，下载中忽略迟到回包",
+  "version": "0.7.0.0",
+  "notes": "0.7.0 第一期：判断依据与知识库开放可改、三模块一致/不同对照、命中依据落盘与备份 v4 纳入知识库",
   "installer": {
-    "file": "临证录-安装包-0.6.4.18.exe",
-    "mirror": "临证录-安装包-0.6.4.18-dfc3308d.bin",
-    "sha256": "dfc3308d5ad7fdea9f2b530a7a4acb0aba149604cfda0787fea8777f318317ad",
-    "size": 5215100
+    "file": "临证录-安装包-0.7.0.0.exe",
+    "mirror": "临证录-安装包-0.7.0.0-6fd2daa3.bin",
+    "sha256": "6fd2daa34d675afbc2585ce7fce544e68c36d98998b23b0dfcb0c33af6a1d6bc",
+    "size": 5228784
   },
-  "publishedAt": "2026-12-24T14:34:05.748Z",
-  "manifest": "version-ade485a9.json"
+  "publishedAt": "2026-12-25T12:24:24.491Z",
+  "manifest": "version-66b47825.json"
 }
