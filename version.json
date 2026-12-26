@@ -1,12 +1,12 @@
 {
-  "version": "0.7.0.2",
-  "notes": "判断依据支持自定义维度与倾向；补齐咳喘痰/水肿浮肿/肌肤等问诊字段；条目类型显示中文",
+  "version": "0.7.0.3",
+  "notes": "二期：气血津液辨证引擎 + 知识库二期（施治进册/导出/复盘/采纳趋势/提炼）",
   "installer": {
-    "file": "临证录-安装包-0.7.0.2.exe",
-    "mirror": "临证录-安装包-0.7.0.2-1caf8d21.bin",
-    "sha256": "1caf8d218415eb2e0587275ed2121ddea628fbdec6ea3b2c515531484098bef0",
-    "size": 5231931
+    "file": "临证录-安装包-0.7.0.3.exe",
+    "mirror": "临证录-安装包-0.7.0.3-c0f41d58.bin",
+    "sha256": "c0f41d58dd826d3be5b71a0bfb3383fe9ce40fd1c7e86bc195f7d6503af78792",
+    "size": 5239973
   },
-  "publishedAt": "2026-12-26T08:40:51.415Z",
-  "manifest": "version-12533f0a.json"
+  "publishedAt": "2026-12-26T12:16:31.493Z",
+  "manifest": "version-1a2a8c4c.json"
 }
