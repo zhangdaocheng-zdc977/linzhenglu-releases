@@ -1,0 +1,12 @@
+{
+  "version": "0.7.0.15",
+  "notes": "五运六气盘字符放大，提升可读性",
+  "installer": {
+    "file": "临证录-安装包-0.7.0.15.exe",
+    "mirror": "临证录-安装包-0.7.0.15-7c4771d1.bin",
+    "sha256": "7c4771d16b20961fb8c5d16a2c05f0f1c77bef46155a81b9f244f0490ace4dae",
+    "size": 5250670
+  },
+  "publishedAt": "2026-12-27T14:14:13.110Z",
+  "manifest": "version-d728f58e.json"
+}
