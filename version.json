@@ -1,12 +1,12 @@
 {
-  "version": "0.7.0.5",
-  "notes": "修复知识册命中文案英文占位符，界面全部中文化",
+  "version": "0.7.0.7",
+  "notes": "知识册新增复合条件（且/或/非）编辑；气血津液 12 证型进册（查看/编辑/自定义新增）；修改记录移出软件、独立为 CHANGELOG.md",
   "installer": {
-    "file": "临证录-安装包-0.7.0.5.exe",
-    "mirror": "临证录-安装包-0.7.0.5-eb6ad94d.bin",
-    "sha256": "eb6ad94d2209eddfb6689374c1be83bbe72a5ffd560ed4a09e1eef93a7b675ef",
-    "size": 5250831
+    "file": "临证录-安装包-0.7.0.7.exe",
+    "mirror": "临证录-安装包-0.7.0.7-c96723c7.bin",
+    "sha256": "c96723c7d1a4783f523a1536fc2784526e7f3333e2a56eadc672dfb1b03458bb",
+    "size": 5248665
   },
-  "publishedAt": "2026-12-27T02:27:35.549Z",
-  "manifest": "version-771dba4f.json"
+  "publishedAt": "2026-12-27T09:11:36.997Z",
+  "manifest": "version-649bebd0.json"
 }
