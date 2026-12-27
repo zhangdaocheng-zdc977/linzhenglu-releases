@@ -1,12 +1,12 @@
 {
-  "version": "0.7.0.11",
-  "notes": "知识库新增入口统一（八纲判断依据与气血津液证型合并）；知识库工具栏随滚动固定；使用说明书知识库章节详细扩写；精简编辑表单说明",
+  "version": "0.7.0.15",
+  "notes": "五运六气盘字符放大，提升可读性",
   "installer": {
-    "file": "临证录-安装包-0.7.0.11.exe",
-    "mirror": "临证录-安装包-0.7.0.11-df851107.bin",
-    "sha256": "df851107fe0f35e3851d28b0b89186db481a842b1e5a8264667df1cadb336c18",
-    "size": 5250792
+    "file": "临证录-安装包-0.7.0.15.exe",
+    "mirror": "临证录-安装包-0.7.0.15-7c4771d1.bin",
+    "sha256": "7c4771d16b20961fb8c5d16a2c05f0f1c77bef46155a81b9f244f0490ace4dae",
+    "size": 5250670
   },
-  "publishedAt": "2026-12-27T11:44:54.976Z",
-  "manifest": "version-443f1dae.json"
+  "publishedAt": "2026-12-27T14:14:13.110Z",
+  "manifest": "version-d728f58e.json"
 }
