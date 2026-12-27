@@ -1,12 +1,12 @@
 {
-  "version": "0.7.0.4",
-  "notes": "设置页整合使用说明书（iframe 内嵌说明书二级页面）",
+  "version": "0.7.0.5",
+  "notes": "修复知识册命中文案英文占位符，界面全部中文化",
   "installer": {
-    "file": "临证录-安装包-0.7.0.4.exe",
-    "mirror": "临证录-安装包-0.7.0.4-59b8e3d4.bin",
-    "sha256": "59b8e3d4f5504e37c74db0bbf86f6037111f167f212d62c14629dcbb40d6c9cd",
-    "size": 5250252
+    "file": "临证录-安装包-0.7.0.5.exe",
+    "mirror": "临证录-安装包-0.7.0.5-eb6ad94d.bin",
+    "sha256": "eb6ad94d2209eddfb6689374c1be83bbe72a5ffd560ed4a09e1eef93a7b675ef",
+    "size": 5250831
   },
-  "publishedAt": "2026-12-27T02:11:33.749Z",
-  "manifest": "version-39e98d5e.json"
+  "publishedAt": "2026-12-27T02:27:35.549Z",
+  "manifest": "version-771dba4f.json"
 }
