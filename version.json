@@ -1,12 +1,12 @@
 {
-  "version": "0.7.0.17",
-  "notes": "运气盘双击放大查看（滚轮缩放）；修复首页经络铜人图窗口最大化后被裁扁",
+  "version": "0.7.0.23",
+  "notes": "辅助诊断与施治推荐 + 施治方案折叠排序 + 外治法库扩充 + 更新下载流程优化",
   "installer": {
-    "file": "临证录-安装包-0.7.0.17.exe",
-    "mirror": "临证录-安装包-0.7.0.17-a2cf3d1c.bin",
-    "sha256": "a2cf3d1c6ec85b6760cbc2426f45b4802036ecc7c63b367c8ff8e8cd6d2cd413",
-    "size": 5251409
+    "file": "临证录-安装包-0.7.0.23.exe",
+    "mirror": "临证录-安装包-0.7.0.23-864f560a.bin",
+    "sha256": "864f560a781ec69b15aaac2566507ad6e3d72d3df590634f08ba1e0ae18e025f",
+    "size": 5256161
   },
-  "publishedAt": "2026-12-27T15:24:19.549Z",
-  "manifest": "version-cab9951a.json"
+  "publishedAt": "2026-12-28T12:06:50.496Z",
+  "manifest": "version-42c87187.json"
 }
