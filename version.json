@@ -1,12 +1,12 @@
 {
-  "version": "0.7.0.23",
-  "notes": "辅助诊断与施治推荐 + 施治方案折叠排序 + 外治法库扩充 + 更新下载流程优化",
+  "version": "0.7.0.29",
+  "notes": "修复更新安装启动静默失败：载荷改纯 ASCII 路径、等待加超时、失败原因回传界面并给出手动安装指引",
   "installer": {
-    "file": "临证录-安装包-0.7.0.23.exe",
-    "mirror": "临证录-安装包-0.7.0.23-864f560a.bin",
-    "sha256": "864f560a781ec69b15aaac2566507ad6e3d72d3df590634f08ba1e0ae18e025f",
-    "size": 5256161
+    "file": "临证录-安装包-0.7.0.29.exe",
+    "mirror": "临证录-安装包-0.7.0.29-5ee6bf0d.bin",
+    "sha256": "5ee6bf0d3201a3da75f8e600018727a4ddfd75499400ab0a45d7b68800e927df",
+    "size": 5258073
   },
-  "publishedAt": "2026-12-28T12:06:50.496Z",
-  "manifest": "version-42c87187.json"
+  "publishedAt": "2026-12-29T12:27:09.598Z",
+  "manifest": "version-6fdde553.json"
 }
