@@ -1,12 +1,12 @@
 {
-  "version": "0.7.0.49",
-  "notes": "AI 引擎安装后自动结束 Ollama 桌面应用（不再弹出 Ollama 注册/登录向导，本地 AI 无需账号）；已下到 Ollama 默认目录的模型自动沿用，不重下",
+  "version": "0.7.0.50",
+  "notes": "AI 辨证参考超时修复：常规辨证/施治上下文不再带其他患者、历次就诊精简限 4 条、知识册 ≤10、知识包 ≤6；qwen3 等模型请求关闭思考；上下文窗口 8192、等待上限 300 秒；crash.log 记录生成耗时与 token 统计",
   "installer": {
-    "file": "临证录-安装包-0.7.0.49.exe",
-    "mirror": "临证录-安装包-0.7.0.49-e0ee3662.bin",
-    "sha256": "e0ee36624c587dfad9e2d075222f087ac8a4452d4c3efecda3691aeef1beb5fd",
-    "size": 5523003
+    "file": "临证录-安装包-0.7.0.50.exe",
+    "mirror": "临证录-安装包-0.7.0.50-280b3842.bin",
+    "sha256": "280b3842797bd22875c8bbaa248f6b654dd96c8425a8bb9c4d9f1dba1704f447",
+    "size": 5524818
   },
-  "publishedAt": "2027-01-02T04:13:25.629Z",
-  "manifest": "version-a4efaffa.json"
+  "publishedAt": "2027-01-02T05:12:10.020Z",
+  "manifest": "version-3f23b356.json"
 }
