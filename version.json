@@ -1,12 +1,12 @@
 {
-  "version": "0.7.0.51",
-  "notes": "AI 辨证参考「暂未给出可用候选」修复：截断 JSON 补齐、中文别名键/字符串数组/对象映射容错、解析失败从原文捞证型；maxTokens 辨证 1500 / 施治 2200；外层等待覆盖冷启动余量；crash.log 记输出字数与前 200 字",
+  "version": "0.7.0.52",
+  "notes": "AI 失败原因透传与诊断日志入口：按原因给出中文提示；第二档解析容错；设置页新增复制 AI 诊断日志与打开日志文件夹",
   "installer": {
-    "file": "临证录-安装包-0.7.0.51.exe",
-    "mirror": "临证录-安装包-0.7.0.51-dd900f9e.bin",
-    "sha256": "dd900f9effe979d26b41dfff62c1a616f890c5a6f86daaeeeaef7da64b9c0778",
-    "size": 5527099
+    "file": "临证录-安装包-0.7.0.52.exe",
+    "mirror": "临证录-安装包-0.7.0.52-fcd76094.bin",
+    "sha256": "fcd760948590f95b66eaa0bf0e4c5350b9ee3834a9d731614d61a84d3593e6d6",
+    "size": 5529805
   },
-  "publishedAt": "2027-01-02T09:51:07.319Z",
-  "manifest": "version-3b593a94.json"
+  "publishedAt": "2027-01-02T10:16:14.285Z",
+  "manifest": "version-6c061978.json"
 }
