@@ -1,12 +1,12 @@
 {
-  "version": "0.7.0.50",
-  "notes": "AI 辨证参考超时修复：常规辨证/施治上下文不再带其他患者、历次就诊精简限 4 条、知识册 ≤10、知识包 ≤6；qwen3 等模型请求关闭思考；上下文窗口 8192、等待上限 300 秒；crash.log 记录生成耗时与 token 统计",
+  "version": "0.7.0.51",
+  "notes": "AI 辨证参考「暂未给出可用候选」修复：截断 JSON 补齐、中文别名键/字符串数组/对象映射容错、解析失败从原文捞证型；maxTokens 辨证 1500 / 施治 2200；外层等待覆盖冷启动余量；crash.log 记输出字数与前 200 字",
   "installer": {
-    "file": "临证录-安装包-0.7.0.50.exe",
-    "mirror": "临证录-安装包-0.7.0.50-280b3842.bin",
-    "sha256": "280b3842797bd22875c8bbaa248f6b654dd96c8425a8bb9c4d9f1dba1704f447",
-    "size": 5524818
+    "file": "临证录-安装包-0.7.0.51.exe",
+    "mirror": "临证录-安装包-0.7.0.51-dd900f9e.bin",
+    "sha256": "dd900f9effe979d26b41dfff62c1a616f890c5a6f86daaeeeaef7da64b9c0778",
+    "size": 5527099
   },
-  "publishedAt": "2027-01-02T05:12:10.020Z",
-  "manifest": "version-3f23b356.json"
+  "publishedAt": "2027-01-02T09:51:07.319Z",
+  "manifest": "version-3b593a94.json"
 }
