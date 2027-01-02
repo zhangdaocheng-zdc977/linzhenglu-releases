@@ -1,12 +1,12 @@
 {
-  "version": "0.7.0.48",
-  "notes": "AI 首次下载健壮性修复：引擎下载断点续传（Range）、断网自动重试 3 次、3 秒进度心跳（慢网速不被误判超时）、失败时界面直接显示具体原因与异常详情（此前只显示「未知错误」）",
+  "version": "0.7.0.49",
+  "notes": "AI 引擎安装后自动结束 Ollama 桌面应用（不再弹出 Ollama 注册/登录向导，本地 AI 无需账号）；已下到 Ollama 默认目录的模型自动沿用，不重下",
   "installer": {
-    "file": "临证录-安装包-0.7.0.48.exe",
-    "mirror": "临证录-安装包-0.7.0.48-b43f9813.bin",
-    "sha256": "b43f9813409e180be49c2628733e2668631e67903aef066b0476df53947aa894",
-    "size": 5522561
+    "file": "临证录-安装包-0.7.0.49.exe",
+    "mirror": "临证录-安装包-0.7.0.49-e0ee3662.bin",
+    "sha256": "e0ee36624c587dfad9e2d075222f087ac8a4452d4c3efecda3691aeef1beb5fd",
+    "size": 5523003
   },
-  "publishedAt": "2027-01-02T03:44:22.387Z",
-  "manifest": "version-99815dab.json"
+  "publishedAt": "2027-01-02T04:13:25.629Z",
+  "manifest": "version-a4efaffa.json"
 }
